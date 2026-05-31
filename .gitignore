@@ -1,0 +1,16 @@
+# Node
+bidding-client/node_modules/
+bidding-client/.next/
+bidding-client/dist/
+*.log
+
+# Java/Maven
+bidding.server/target/
+*.class
+*.jar
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
